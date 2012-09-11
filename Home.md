@@ -41,7 +41,7 @@
 
 ## HowTos
 
-### HTTP/S tour 
+### [HTTP/S tour](https://github.com/koanlogic/klone/wiki/KLone2-HTTP-S-Features) 
 How to integrate a PKI based on X.509 certificates into KLone (see also https example klapp)
 
 ### User-provided hooks 
