@@ -50,7 +50,7 @@ How to provide callback functions that get called on particular events (server s
 ### [Using KLone as a normal server](https://github.com/koanlogic/klone/wiki/Using-KLone-as-a-normal-server)
 How to setup KLone to serve static files and PHP scripts
 
-### File uploads 
+### [File uploads](https://github.com/koanlogic/klone/wiki/File-uploads)
 Simple demo to show how to handle file uploads
 
 ### Debugging 
