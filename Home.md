@@ -44,7 +44,7 @@
 ### [HTTP/S tour](https://github.com/koanlogic/klone/wiki/KLone2-HTTP-S-Features) 
 How to integrate a PKI based on X.509 certificates into KLone (see also https example klapp)
 
-### User-provided hooks 
+### [User-provided hooks](https://github.com/koanlogic/klone/wiki/User-provided-hooks) 
 How to provide callback functions that get called on particular events (server startup, new requests, etc.)
 
 ### Using KLone as a normal server 
