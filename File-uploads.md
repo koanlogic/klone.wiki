@@ -4,7 +4,8 @@ Follow the bootstrap procedure in the [tutorial](http://koanlogic.com/klone/tut.
 
 We will create two files (but you can merge them if you really want to):
 * the first file `upload.html` contains just the HTML tags needed to the browser to display the file selection widget;
-    
+
+> 
     <!-- upload.html -->
     <body>
     <form method="post" enctype="multipart/form-data" action="filesubmit.kl1">
@@ -16,29 +17,30 @@ We will create two files (but you can merge them if you really want to):
     
 * the second file `filesubmit.kl1` is the actual KLone script that extract the file information from the request object and displays its name and size.
 
+>
     <!-- filesubmit.kl1 -->
     <body>
     <%
         char filename[U_FILENAME_MAX], client_filename[U_FILENAME_MAX];
         char mime_type[MIME_TYPE_BUFSZ];
         size_t file_sz;
-
+>        
         /* disable client side caching */
         response_disable_caching(response);
-
+>        
         if(!request_get_arg(request, "submit"))
             goto footer; /* error */
-
+>        
         /* get the uploaded file */
         if(request_get_uploaded_file(request, "input_file", 0, filename,
                 client_filename, mime_type, &file_sz))
             goto footer; /* error */
-
+>        
         io_printf(out, "mime_type: %s <p>", mime_type);
         io_printf(out, "temporary filename: %s <p>", filename);
         io_printf(out, "client filename: %s <p>", client_filename);
         io_printf(out, "file size: %u <p>", file_sz);
-
+>        
         /* do something with the file... e.g.:
          * (void) u_copy(filename, "/tmp/uploaded_file");
          */                                                              
