@@ -47,7 +47,7 @@ How to integrate a PKI based on X.509 certificates into KLone (see also https ex
 ### [User-provided hooks](https://github.com/koanlogic/klone/wiki/User-provided-hooks) 
 How to provide callback functions that get called on particular events (server startup, new requests, etc.)
 
-### Using KLone as a normal server 
+### [Using KLone as a normal server](https://github.com/koanlogic/klone/wiki/Using-KLone-as-a-normal-server)
 How to setup KLone to serve static files and PHP scripts
 
 ### File uploads 
