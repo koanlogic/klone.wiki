@@ -56,7 +56,7 @@ Simple demo to show how to handle file uploads
 ### [Debugging](https://github.com/koanlogic/klone/wiki/Debugging)
 Useful tips for debugging KLone applications
 
-### Login with KLone 
+### [Login with KLone](https://github.com/koanlogic/klone/wiki/Login-with-KLone)
 How to add a login to Klone applications (see also simple-auth example klapp)
 
 ### Basic access authentication
