@@ -53,7 +53,7 @@ How to setup KLone to serve static files and PHP scripts
 ### [File uploads](https://github.com/koanlogic/klone/wiki/File-uploads)
 Simple demo to show how to handle file uploads
 
-### Debugging 
+### [Debugging](https://github.com/koanlogic/klone/wiki/Debugging)
 Useful tips for debugging KLone applications
 
 ### Login with KLone 
