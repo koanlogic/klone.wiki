@@ -67,7 +67,7 @@ How to use the basic access authentication defined in HTTP protocol (download : 
 ### KLone IRL
 Real life examples of software based on KLone
 
-### Wishlist 
+### [Wishlist](https://github.com/koanlogic/klone/wiki/Wishlist)
 Features you’d like to see in future releases of KLone
 
 
