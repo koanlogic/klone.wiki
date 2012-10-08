@@ -1,7 +1,7 @@
 ## Platforms
 <table>
  <tr>
-  <th align="left">[KLone and OpenWRT](https://github.com/koanlogic/klone/wiki/KLone-and-OpenWRT)</th>
+  <th align="left"><a href="https://github.com/koanlogic/klone/wiki/KLone-and-OpenWRT">KLone and OpenWRT</a></th>
   <th align="left">KLone on Linux</th>
   <th align="left">KLone on FreeBSD 6.2</th>
  </tr>
