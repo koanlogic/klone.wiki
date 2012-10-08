@@ -60,7 +60,7 @@ Useful tips for debugging KLone applications
 How to add a login to Klone applications (see also simple-auth example klapp)
 
 ### [Basic access authentication](https://github.com/koanlogic/klone/wiki/Basic-access-authentication)
-How to use the basic access authentication defined in HTTP protocol (download : :basic_authentication.zip)
+How to use the basic access authentication defined in HTTP protocol (download : [basic_authentication.zip](http://www.koanlogic.com/download/klone/basic_authentication.zip) )
 
 ## Misc
 
