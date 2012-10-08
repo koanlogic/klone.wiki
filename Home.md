@@ -3,7 +3,7 @@
  <tr>
   <th align="left"><a href="https://github.com/koanlogic/klone/wiki/KLone-and-OpenWRT">KLone and OpenWRT</a></th>
   <th align="left"><a href="https://github.com/koanlogic/klone/wiki/KLone-on-Linux">KLone on Linux</a></th>
-  <th align="left">KLone on FreeBSD 6.2</th>
+  <th align="left"><a href="https://github.com/koanlogic/klone/wiki/KLone-on-FreeBSD-6.2">KLone on FreeBSD 6.2</a></th>
  </tr>
  <tr>
   <td align="left">How to integrate you KLone web application into the OpenWrt build environment.</td>
