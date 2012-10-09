@@ -10,7 +10,7 @@
   <td align="left">How to build a KLone app on Linux (should work on any distro)</td>
   <td align="left">How to build a KLone app on (a rather old) FreeBSD</td>
  <tr>
-  <th align="left">KLone on NetBSD 4.0</th>
+  <th align="left"><a href="https://github.com/koanlogic/klone/wiki/KLone-on-NetBSD-4.0">KLone on NetBSD 4.0</a></th>
   <th align="left">KLone on Windows (MinGW)</th>
   <th align="left">KLone on Windows (Cygwin)</th>
  </tr>
