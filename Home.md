@@ -31,7 +31,7 @@
  </tr>
  <tr>
   <th align="left">KLone on on TQM860 board</th>
-  <th align="left">KLone on uClinux</th>
+  <th align="left"><a href="https://github.com/koanlogic/klone/wiki/KLone-on-uClinux">KLone on uClinux</a></th>
  </tr>
  <tr>
   <td align="left">How to run KLone on TQM860 board</td>
