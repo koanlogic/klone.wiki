@@ -21,8 +21,8 @@
  </tr>
  <tr>
   <th align="left">KLone on QNX (Linux host)</th>
-  <th align="left">KLone on QNX (Windows host) /th>
-  <th align="left">KLone and ELDK </th>
+  <th align="left">KLone on QNX (Windows host)</th>
+  <th align="left">KLone and ELDK</th>
  </tr>
  <tr>
   <td align="left">How to cross-build KLone for QNX/td>
