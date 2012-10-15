@@ -12,7 +12,7 @@
  <tr>
   <th align="left"><a href="https://github.com/koanlogic/klone/wiki/KLone-on-NetBSD-4.0">KLone on NetBSD 4.0</a></th>
   <th align="left"><a href="https://github.com/koanlogic/klone/wiki/KLone-on-Windows-(MinGW)">KLone on Windows (MinGW)</a></th>
-  <th align="left">KLone on Windows (Cygwin)</th>
+  <th align="left"><a href="https://github.com/koanlogic/klone/wiki/KLone-on-Windows-(Cygwin)">KLone on Windows (Cygwin)</a></th>
  </tr>
  <tr>
   <td align="left">How to build a KLone app on NetBSD</td>
