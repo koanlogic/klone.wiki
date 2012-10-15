@@ -20,7 +20,7 @@
   <td align="left">How to build a KLone app on Windows using Cygwin</td>
  </tr>
  <tr>
-  <th align="left">KLone on QNX (Linux host)</th>
+  <th align="left"><a ref="https://github.com/koanlogic/klone/wiki/KLone-on-QNX-(Linux-host)">KLone on QNX (Linux host)</a></th>
   <th align="left">KLone on QNX (Windows host)</th>
   <th align="left">KLone and ELDK</th>
  </tr>
