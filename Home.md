@@ -30,7 +30,7 @@
   <td align="left">How to cross build KLone using the Embedded Linux Development Kit</td>
  </tr>
  <tr>
-  <th align="left">KLone on on TQM860 board</th>
+  <th align="left"><a href="https://github.com/koanlogic/klone/wiki/KLone-on-TQM860-board">KLone on TQM860 board</a></th>
   <th align="left"><a href="https://github.com/koanlogic/klone/wiki/KLone-on-uClinux">KLone on uClinux</a></th>
  </tr>
  <tr>
