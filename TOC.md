@@ -1,4 +1,4 @@
-Welcome to the main Wiki Home page. 
+Welcome to the Table of Contents.
 
 The following links will lead you to the homepages of KLone and the two subprojects LibU and MaKL:
 
