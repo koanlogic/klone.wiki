@@ -5,7 +5,7 @@ The following links will lead you to the Wiki homepages of KLone and the two sub
 ### [KLone](https://github.com/koanlogic/klone/wiki/)
 KLone is a fully-featured, multiplatform, web application development framework, targeted especially for embedded systems and appliances.
 
-### [Libu](https://github.com/koanlogic/libu/wiki/)
+### [LibU](https://github.com/koanlogic/libu/wiki/)
 LibU is a multiplatform utility library written in C, with APIs for handling memory allocation, networking and URI parsing, string manipulation, debugging, and logging in a very compact way, plus many other miscellaneous tasks.
 
 ### [MaKL](https://github.com/koanlogic/makl/wiki/)
