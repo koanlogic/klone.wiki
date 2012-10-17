@@ -1,6 +1,6 @@
 Welcome to the Table of Contents.
 
-The following links will lead you to the homepages of KLone and the two subprojects LibU and MaKL:
+The following links will lead you to the Wiki homepages of KLone and the two subprojects LibU and MaKL:
 
 ### [KLone](https://github.com/koanlogic/klone/wiki/)
 KLone is a fully-featured, multiplatform, web application development framework, targeted especially for embedded systems and appliances.
