@@ -1,8 +1,8 @@
 KLone (Ver 2.x and 3.x) supports user-provided hooks.
 
-Developers can let KLone call their own functions on interesting events (see below). To enable this functionality KLone must be configured with `--enable_hooks`. When compiled this way Klone will call `hooks_setup()` to gived the user the opportunity to register his hooks.
+Developers can let KLone call their own functions on interesting events (see below). To enable this functionality KLone must be configured with `--enable_hooks`. When compiled this way KLone will call `hooks_setup()` to give the user the opportunity to register his hooks.
 
-You can define `hooks_setup()` in a .kl1 page or in any other C file that gets linked to the main Klone daemon.
+You can define `hooks_setup()` in a .kl1 page or in any other C file that gets linked to the main KLone daemon.
 
 Currently supported events are:
 * **Server Startup:** called when the server starts;
