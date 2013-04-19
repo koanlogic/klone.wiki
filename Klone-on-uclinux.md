@@ -1,4 +1,3 @@
-
 ### uClinux Installation
 
 Install uClinux as detailed in http://www.uclinux.org/get_started/uClinuxbeginner.html doing the basic steps detailed in the following paragraphs:
@@ -35,7 +34,7 @@ This file will be saved as m68k-elf.tc in your KLone application top-level direc
 
 Now it’s time for the top-level KLone Makefile:
 
-    KLONE_VERSION = 2.1.0
+    KLONE_VERSION = 3.1.0
     KLONE_CUSTOM_TC = $(CURDIR)/m68k-elf.tc
     WEBAPP_DIR = $(CURDIR)/webapp
     include klapp.mk
