@@ -113,6 +113,11 @@ KLone provides the Model, while Flex brings the View and Controller components.
 ### Msgchan - Server Push Mode ( [download](http://www.koanlogic.com/download/klone/klapp-msgchan-1.2.2.tar.gz) ) 
 This sample applications shows how KLone can be extended to push data from server to client.
 
+### Ajax Shopping Cart Example ( [download](http://www.koanlogic.com/download/klone/klapp-ajax-shopping.tar.gz) )  NEW ! 
+A shopping cart example which combines usage of Javascript, CSS and AJAX request (note: might need manual refresh).
+
+By Mickael Auger.
+
 ### Regex-based URL dispatcher using the Kilt module (KLone 2.2.0 or above) ( [download](http://www.koanlogic.com/download/klone/klapp-kilt-1.0.0.tar.gz) ) 
 Enabling the Kilt module KLone replies to HTTP requests based on regular expression dispatching table.
 
