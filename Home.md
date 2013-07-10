@@ -118,7 +118,7 @@ A shopping cart example which combines usage of Javascript, CSS and AJAX request
 
 By Mickael Auger.
 
-### Regex-based URL dispatcher using the Kilt module (KLone 2.2.0 or above) ( [download](http://www.koanlogic.com/download/klone/klapp-kilt-1.0.0.tar.gz) ) 
+### Regex-based URL dispatcher based on Kilt module (>= KLone 2.2.0) ( [download](http://www.koanlogic.com/download/klone/klapp-kilt-1.0.0.tar.gz) ) 
 Enabling the Kilt module KLone replies to HTTP requests based on regular expression dispatching table.
 
 ### Sample LAMP system: Acmezon Book Rating System ( [download](http://www.koanlogic.com/download/klone/klapp-lamp-1.0.1.tar.gz) ) 
