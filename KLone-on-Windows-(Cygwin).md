@@ -2,7 +2,7 @@
 
 ## Install Cygwin
 
-Download the Cygwin setup program from: http://www.cygwin.com/setup.exe
+Download the Cygwin setup program from: http://cygwin.com/setup-x86.exe (32-bit) or http://cygwin.com/setup-x86_64.exe (64-bit).
 
 Run the installer and follow the instructions. Make sure to check checkboxes `make` and `gcc` under “Devel” category and `wget` under “Web” category.
 
