@@ -47,7 +47,7 @@ Ready to compile:
 
     $ make
 
-Please note that the kloned link is broken, nonetheless the server has been built and you can find it at: klone-2.1.0/build/target/klone-core-2.1.0/src/kloned/kloned.
+If the kloned link is broken, the server has been built and you can find it at: klone-${KLONE_VERSION}/build/target/klone-core-${KLONE_VERSION}/src/kloned/kloned.
 
 
 ### Configuration and Running
@@ -58,8 +58,7 @@ Since uClinux has no fork(2) system call, the iterative server model is the only
 
     main.model  iterative
     main.type   http
-    main.addr.type  IPv4
-    main.addr.port  8080
+    main.addr   tcp4://*:8080
 
 Also you may want to use the -F command line argument to tell kloned not to detach from the controlling terminal via daemon(3) which in turn would call fork(2):
 
