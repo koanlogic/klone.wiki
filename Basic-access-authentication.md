@@ -1,11 +1,11 @@
 
 by AUGER Mickael (form France)
 
-This document explain an use of basic access authentication defined by HTTP protocol. This method use the base64 encoding.
+This document explains the use of basic access authentication defined by HTTP protocol. This method uses the base64 encoding.
 
 ## Contents of archive
 
-The joined archive contents the next file :
+The joined archive contains the following files :
 
      basic_auth/    → library to use the basic authentication (detailed below)
          basic_auth.c
